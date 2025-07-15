@@ -1,0 +1,81 @@
+trading:
+  symbols: ["BTCUSDT", "ETHUSDT", "ADAUSDT", "SOLUSDT", "DOGEUSDT"]
+  exchanges: ["binance", "kucoin", "bybit"]
+  timeframes: ["1m", "5m", "15m", "1h", "4h", "1d"]
+  base_currency: "USDT"
+  max_positions: 5
+  min_order_size: 10.0
+
+risk_management:
+  max_portfolio_risk: 0.02
+  max_single_trade_risk: 0.005
+  stop_loss_multiplier: 2.0
+  take_profit_multiplier: 3.0
+  max_drawdown_threshold: 0.15
+  kelly_criterion: true
+  var_confidence: 0.95
+
+ml_models:
+  retrain_interval: 24  # hours
+  lookback_period: 1000
+  prediction_horizon: 24
+  ensemble_weights:
+    xgboost: 0.3
+    lightgbm: 0.3
+    lstm: 0.2
+    transformer: 0.2
+  feature_importance_threshold: 0.01
+
+rl_training:
+  algorithm: "PPO"
+  training_steps: 1000000
+  learning_rate: 0.0003
+  batch_size: 64
+  gamma: 0.99
+  clip_range: 0.2
+  value_function_coef: 0.5
+  entropy_coef: 0.01
+
+data_sources:
+  price_data:
+    - binance
+    - coinbase
+    - kraken
+  macro_data:
+    - federal_reserve
+    - yahoo_finance
+    - alpha_vantage
+  sentiment_data:
+    - reddit
+    - twitter
+    - news_api
+  onchain_data:
+    - whale_alert
+    - etherscan
+    - blockchain_info
+
+monitoring:
+  anomaly_detection:
+    enabled: true
+    threshold: 3.0
+    lookback_window: 168  # hours
+  self_healing:
+    enabled: true
+    max_retries: 3
+    escalation_threshold: 5
+  performance_tracking:
+    benchmark: "BTC"
+    metrics: ["sharpe", "sortino", "calmar", "max_drawdown"]
+
+interfaces:
+  telegram:
+    enabled: true
+    admin_users: []
+  dashboard:
+    enabled: true
+    port: 8050
+    host: "0.0.0.0"
+  api:
+    enabled: true
+    port: 5000
+    host: "0.0.0.0"
