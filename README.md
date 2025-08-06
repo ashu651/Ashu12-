@@ -1,370 +1,242 @@
-# 📸 Snapzy - Instagram Clone
+# AI Omega Ultra Trading Bot 🚀
 
-A full-stack social media application built with React, Node.js, Express, and MongoDB. Share photos, connect with friends, and discover amazing content.
+An advanced AI-powered cryptocurrency trading bot with machine learning, reinforcement learning, and multi-exchange support.
 
-![Snapzy](https://img.shields.io/badge/Snapzy-Social%20Media-blue)
-![React](https://img.shields.io/badge/React-18.x-61dafb)
-![Node.js](https://img.shields.io/badge/Node.js-18.x-green)
-![MongoDB](https://img.shields.io/badge/MongoDB-6.x-green)
-![TypeScript](https://img.shields.io/badge/TypeScript-5.x-blue)
+## 🌟 Features
 
-## ✨ Features
+### 🤖 AI/ML Capabilities
+- **Machine Learning Models**: XGBoost, LightGBM, Random Forest ensemble
+- **Deep Learning**: LSTM, CNN, Transformer models
+- **Reinforcement Learning**: PPO agent for portfolio optimization
+- **Genetic Algorithms**: Parameter optimization
+- **Symbolic Regression**: Automatic formula discovery
 
-### 🔐 Authentication
-- User registration and login
-- JWT-based authentication
-- Protected routes and API endpoints
-- Profile management
+### 📊 Data Sources
+- **Price Data**: Multiple exchanges (Binance, KuCoin, Bybit)
+- **Sentiment Analysis**: Reddit, Twitter, news articles
+- **On-chain Analytics**: Whale movements, blockchain metrics
+- **Macro Data**: VIX, DXY, economic indicators
+- **Technical Analysis**: 100+ indicators, wavelets, Fourier transforms
 
-### 📱 Social Features
-- Upload and share photos with captions
-- Like and comment on posts
-- Follow/unfollow users
-- Real-time feed updates
-- User search and discovery
-- Profile pages with post grids
+### ⚡ Risk Management
+- **Fuzzy Logic**: Adaptive position sizing
+- **Multi-timeframe Analysis**: Risk across different windows
+- **Regime Detection**: Market state identification
+- **Dynamic Hedging**: Automated risk mitigation
+- **VaR Calculation**: Value at Risk monitoring
 
-### 🎨 User Interface
-- Modern, responsive design
-- Mobile-first approach
-- Instagram-like user experience
-- Dark/light theme support
-- Smooth animations and transitions
+### 🎯 Execution
+- **Multi-exchange Trading**: Unified API layer
+- **Smart Order Routing**: Optimal execution
+- **Position Management**: Real-time P&L tracking
+- **Backtesting**: Historical performance analysis
 
-### 🚀 Technical Features
-- Image upload with Cloudinary integration
-- Real-time notifications
-- Infinite scroll pagination
-- Image optimization and compression
-- RESTful API design
-- Input validation and sanitization
+### 🔧 Monitoring & Maintenance
+- **Anomaly Detection**: Black swan event alerts
+- **Self-healing**: Automatic error recovery
+- **GPT Integration**: AI-powered code improvements
+- **Performance Tracking**: Comprehensive metrics
 
-## 🛠️ Tech Stack
+### 📱 Interfaces
+- **Telegram Bot**: Full-featured mobile interface
+- **Web Dashboard**: Real-time performance charts
+- **REST API**: External application integration
 
-### Frontend
-- **React 18** - UI framework
-- **TypeScript** - Type safety
-- **Tailwind CSS** - Styling
-- **React Router** - Navigation
-- **Axios** - HTTP client
-- **React Hot Toast** - Notifications
-- **Lucide React** - Icons
-
-### Backend
-- **Node.js** - Runtime environment
-- **Express.js** - Web framework
-- **MongoDB** - Database
-- **Mongoose** - ODM
-- **JWT** - Authentication
-- **Cloudinary** - Image storage
-- **Multer** - File uploads
-- **bcryptjs** - Password hashing
-
-## 📦 Installation
+## 🚀 Quick Start
 
 ### Prerequisites
-- Node.js 18+ and npm
-- MongoDB database
-- Cloudinary account (for image uploads)
+- Python 3.8+
+- 8GB+ RAM
+- API keys for exchanges and data sources
 
-### 1. Clone the Repository
+### Installation
+
+1. **Clone the repository**
 ```bash
-git clone <repository-url>
-cd snapzy
+git clone https://github.com/yourusername/ai-omega-ultra-trader-bot.git
+cd ai-omega-ultra-trader-bot
 ```
 
-### 2. Backend Setup
+2. **Install dependencies**
 ```bash
-# Navigate to backend directory
-cd backend
-
-# Install dependencies
-npm install
-
-# Create environment file
-cp .env.example .env
-
-# Configure environment variables (see configuration section)
-nano .env
-
-# Start development server
-npm run dev
+chmod +x scripts/install.sh
+./scripts/install.sh
 ```
 
-### 3. Frontend Setup
+3. **Configure settings**
 ```bash
-# Navigate to frontend directory (from project root)
-cd ../
+# Copy and edit configuration files
+cp config/env_secrets.yaml.example config/env_secrets.yaml
+# Edit config/env_secrets.yaml with your API keys
+```
 
-# Install dependencies
-npm install
-
-# Create environment file
-cp .env.example .env
-
-# Configure environment variables
-nano .env
-
-# Start development server
-npm run dev
+4. **Run the bot**
+```bash
+chmod +x scripts/run.sh
+./scripts/run.sh
 ```
 
 ## ⚙️ Configuration
 
-### Backend Environment Variables (`backend/.env`)
-```env
-# Database
-MONGODB_URI=mongodb://localhost:27017/snapzy
-MONGODB_URI_PRODUCTION=mongodb+srv://username:password@cluster.mongodb.net/snapzy
+### API Keys Required
+- **Exchanges**: Binance, KuCoin API keys
+- **Data Sources**: Alpha Vantage, News API
+- **Social Media**: Reddit, Twitter API keys
+- **Notifications**: Telegram bot token
+- **AI Services**: OpenAI API key (optional)
 
-# JWT
-JWT_SECRET=your_super_secret_jwt_key_change_this_in_production
-JWT_EXPIRE=7d
-
-# Server
-PORT=5000
-NODE_ENV=development
-
-# Cloudinary (for image uploads)
-CLOUDINARY_CLOUD_NAME=your_cloud_name
-CLOUDINARY_API_KEY=your_api_key
-CLOUDINARY_API_SECRET=your_api_secret
-
-# Client URL (for CORS)
-CLIENT_URL=http://localhost:5173
+### Trading Settings
+Edit `config/settings.yaml`:
+```yaml
+trading:
+  symbols: ["BTCUSDT", "ETHUSDT", "ADAUSDT"]
+  max_portfolio_risk: 0.02
+  position_sizing: "kelly"
+  
+risk_management:
+  max_drawdown_threshold: 0.15
+  stop_loss_multiplier: 2.0
+  take_profit_multiplier: 3.0
 ```
 
-### Frontend Environment Variables (`/.env`)
-```env
-# API Configuration
-VITE_API_URL=http://localhost:5000/api
+## 📈 Performance Monitoring
 
-# App Configuration
-VITE_APP_NAME=Snapzy
-VITE_APP_URL=http://localhost:5173
+### Telegram Bot Commands
+- `/status` - System status
+- `/balance` - Portfolio balance
+- `/performance` - Performance metrics
+- `/positions` - Current positions
+- `/predictions` - AI predictions
+- `/risk` - Risk assessment
+
+### Web Dashboard
+Access at `http://localhost:8050`
+- Real-time P&L charts
+- Position management
+- Risk metrics
+- Model performance
+
+## 🔧 Advanced Features
+
+### Custom Indicators
+Add your own indicators in `src/data/feature_engineering.py`:
+```python
+def add_custom_indicator(self, df: pd.DataFrame) -> pd.DataFrame:
+    # Your custom indicator logic
+    df['custom_signal'] = your_calculation(df)
+    return df
 ```
 
-### Setting up Cloudinary
-1. Create a free account at [Cloudinary](https://cloudinary.com/)
-2. Get your Cloud Name, API Key, and API Secret from the dashboard
-3. Add these to your backend `.env` file
-
-### Setting up MongoDB
-#### Local MongoDB
-```bash
-# Install MongoDB locally
-# macOS with Homebrew
-brew install mongodb-community
-
-# Start MongoDB service
-brew services start mongodb-community
-
-# Use local connection string
-MONGODB_URI=mongodb://localhost:27017/snapzy
+### Strategy Development
+Implement strategies in `src/models/`:
+```python
+class CustomStrategy:
+    def generate_signals(self, data):
+        # Your strategy logic
+        return signals
 ```
 
-#### MongoDB Atlas (Cloud)
-1. Create account at [MongoDB Atlas](https://www.mongodb.com/atlas)
-2. Create a new cluster
-3. Get connection string and add to `.env`
-4. Whitelist your IP address
-
-## 🚀 Running the Application
-
-### Development Mode
-```bash
-# Terminal 1 - Backend
-cd backend
-npm run dev
-
-# Terminal 2 - Frontend
-npm run dev
+### Risk Management
+Customize risk rules in `src/risk/`:
+```python
+class CustomRiskManager:
+    def calculate_position_size(self, signal, portfolio):
+        # Your risk logic
+        return position_size
 ```
 
-The application will be available at:
-- Frontend: http://localhost:5173
-- Backend API: http://localhost:5000
-
-### Production Build
-```bash
-# Build frontend
-npm run build
-
-# Start backend in production
-cd backend
-npm start
-```
-
-## 📝 API Documentation
-
-### Authentication Endpoints
-- `POST /api/auth/register` - Register new user
-- `POST /api/auth/login` - Login user
-- `GET /api/auth/me` - Get current user
-- `PUT /api/auth/profile` - Update profile
-
-### Posts Endpoints
-- `GET /api/posts/feed` - Get user feed
-- `POST /api/posts` - Create new post
-- `GET /api/posts/:id` - Get single post
-- `PUT /api/posts/:id/like` - Like/unlike post
-- `POST /api/posts/:id/comments` - Add comment
-- `DELETE /api/posts/:id` - Delete post
-- `GET /api/posts/user/:username` - Get user posts
-
-### Users Endpoints
-- `GET /api/users/:username` - Get user profile
-- `PUT /api/users/:userId/follow` - Follow/unfollow user
-- `GET /api/users/search` - Search users
-- `GET /api/users/suggested` - Get suggested users
-- `PUT /api/users/profile-picture` - Update profile picture
-
-## 🎯 Usage
-
-### Creating an Account
-1. Visit the application
-2. Click "Sign up" 
-3. Fill in your details
-4. Verify your account
-
-### Posting Photos
-1. Click the "+" icon in navigation
-2. Select or drag an image
-3. Add caption, location, and tags
-4. Share your post
-
-### Social Interactions
-- Like posts by double-tapping or clicking the heart
-- Comment on posts
-- Follow users to see their content
-- Search for new people to follow
-
-## 🚢 Deployment
-
-### Frontend Deployment (Vercel)
-```bash
-# Build the project
-npm run build
-
-# Deploy to Vercel
-npx vercel
-
-# Set environment variables in Vercel dashboard
-```
-
-### Backend Deployment (Railway/Render)
-```bash
-# Set environment variables
-# Deploy using Railway CLI or Render dashboard
-```
-
-### Database (MongoDB Atlas)
-- Use MongoDB Atlas for production database
-- Update connection string in environment variables
-
-## 📁 Project Structure
+## 🛠️ System Architecture
 
 ```
-snapzy/
-├── backend/                 # Node.js/Express backend
-│   ├── config/             # Database and service configs
-│   ├── controllers/        # Route controllers
-│   ├── middleware/         # Custom middleware
-│   ├── models/            # MongoDB models
-│   ├── routes/            # API routes
-│   ├── uploads/           # Local file storage
-│   ├── .env               # Environment variables
-│   ├── package.json       # Backend dependencies
-│   └── server.js          # Main server file
-├── src/                   # React frontend
-│   ├── components/        # Reusable components
-│   ├── context/          # React context
-│   ├── pages/            # Page components
-│   ├── types/            # TypeScript types
-│   ├── utils/            # Utility functions
-│   └── App.tsx           # Main app component
-├── package.json          # Frontend dependencies
-├── tailwind.config.js    # Tailwind configuration
-├── vite.config.ts        # Vite configuration
-└── README.md             # This file
+├── Data Pipeline
+│   ├── Price Data (Multi-exchange)
+│   ├── Sentiment Analysis
+│   ├── On-chain Metrics
+│   └── Macro Indicators
+│
+├── Feature Engineering
+│   ├── Technical Indicators
+│   ├── Wavelet Analysis
+│   ├── Fourier Transforms
+│   └── Statistical Features
+│
+├── AI/ML Models
+│   ├── Ensemble Methods
+│   ├── Deep Learning
+│   ├── Reinforcement Learning
+│   └── Genetic Optimization
+│
+├── Risk Management
+│   ├── Fuzzy Logic
+│   ├── Regime Detection
+│   ├── Position Sizing
+│   └── Dynamic Hedging
+│
+├── Execution Engine
+│   ├── Order Management
+│   ├── Portfolio Tracking
+│   ├── Multi-exchange API
+│   └── Performance Analysis
+│
+└── Monitoring & Control
+    ├── Anomaly Detection
+    ├── Self-healing
+    ├── Telegram Interface
+    └── Web Dashboard
 ```
 
-## 🧪 Testing
+## 📊 Performance Metrics
 
-### Running Tests
-```bash
-# Backend tests
-cd backend
-npm test
+The bot tracks comprehensive performance metrics:
+- **Returns**: Daily, weekly, monthly, total
+- **Risk-adjusted**: Sharpe ratio, Sortino ratio, Calmar ratio
+- **Drawdown**: Maximum drawdown, recovery time
+- **Win Rate**: Percentage of profitable trades
+- **Profit Factor**: Gross profit / gross loss
 
-# Frontend tests
-npm test
-```
+## 🔒 Security Features
 
-### Manual Testing
-1. Test user registration and login
-2. Upload and share posts
-3. Like and comment functionality
-4. Follow/unfollow users
-5. Search functionality
-6. Profile management
+- **API Key Encryption**: Secure storage of credentials
+- **Rate Limiting**: Exchange API protection
+- **Error Handling**: Graceful failure recovery
+- **Position Limits**: Maximum exposure controls
+- **Emergency Stop**: Immediate trading halt
 
-## 🔧 Troubleshooting
+## 🚨 Risk Warning
 
-### Common Issues
+**Important**: This bot is for educational purposes and advanced users only. Cryptocurrency trading involves significant risk of loss. Key considerations:
 
-#### MongoDB Connection Error
-```bash
-# Check if MongoDB is running
-mongosh
+- **Capital Risk**: Only use funds you can afford to lose
+- **Market Risk**: Crypto markets are highly volatile
+- **Technical Risk**: Software bugs can cause losses
+- **Regulatory Risk**: Ensure compliance with local laws
+- **Exchange Risk**: Counterparty risk with exchanges
 
-# Restart MongoDB service
-brew services restart mongodb-community
-```
+## 📝 License
 
-#### Cloudinary Upload Error
-- Verify API credentials in `.env`
-- Check image file size (max 5MB)
-- Ensure file type is supported
-
-#### CORS Error
-- Check `CLIENT_URL` in backend `.env`
-- Verify frontend URL matches
-
-#### Build Errors
-```bash
-# Clear node_modules and reinstall
-rm -rf node_modules package-lock.json
-npm install
-```
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ## 🤝 Contributing
 
 1. Fork the repository
-2. Create feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit changes (`git commit -m 'Add AmazingFeature'`)
-4. Push to branch (`git push origin feature/AmazingFeature`)
-5. Open Pull Request
-
-## 📜 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## 👥 Authors
-
-- **Snapzy Team** - *Initial work*
-
-## 🙏 Acknowledgments
-
-- Instagram for design inspiration
-- MongoDB for excellent documentation
-- Cloudinary for image management
-- The open-source community
+2. Create a feature branch
+3. Commit your changes
+4. Push to the branch
+5. Create a Pull Request
 
 ## 📞 Support
 
-For support, email support@snapzy.com or join our Slack channel.
+- **GitHub Issues**: Bug reports and feature requests
+- **Discord**: Community support (link coming soon)
+- **Email**: support@ai-omega-trader.com
+- **Documentation**: Full docs at docs.ai-omega-trader.com
+
+## 🙏 Acknowledgments
+
+- Thanks to all contributors and the open-source community
+- Special thanks to the machine learning and trading communities
+- Built with love for the crypto trading community
 
 ---
 
-**Happy Coding! 🚀**
+**Disclaimer**: This software is provided "as is" without warranty. Use at your own risk. Past performance does not guarantee future results.
